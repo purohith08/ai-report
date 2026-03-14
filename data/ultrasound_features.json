@@ -1,0 +1,188 @@
+[{
+        "feature": "posterior acoustic shadow",
+        "possible_diseases": [
+            "gallstones",
+            "renal stone",
+            "bladder stone"
+        ]
+    },
+
+    {
+        "feature": "anechoic cyst",
+        "possible_diseases": [
+            "liver cyst",
+            "renal cyst"
+        ]
+    },
+
+    {
+        "feature": "posterior enhancement",
+        "possible_diseases": [
+            "liver cyst",
+            "renal cyst"
+        ]
+    },
+
+    {
+        "feature": "hyperechoic lesion",
+        "possible_diseases": [
+            "hepatic hemangioma",
+            "gallstones"
+        ]
+    },
+
+    {
+        "feature": "hypoechoic lesion",
+        "possible_diseases": [
+            "pancreatic mass",
+            "liver abscess"
+        ]
+    },
+
+    {
+        "feature": "heterogeneous mass",
+        "possible_diseases": [
+            "pancreatic mass",
+            "liver abscess"
+        ]
+    },
+
+    {
+        "feature": "coarse echotexture",
+        "possible_diseases": [
+            "cirrhosis"
+        ]
+    },
+
+    {
+        "feature": "nodular contour",
+        "possible_diseases": [
+            "cirrhosis"
+        ]
+    },
+
+    {
+        "feature": "organ enlargement",
+        "possible_diseases": [
+            "hepatomegaly",
+            "splenomegaly"
+        ]
+    },
+
+    {
+        "feature": "dilated duct",
+        "possible_diseases": [
+            "gallstones",
+            "cholecystitis",
+            "pancreatitis"
+        ]
+    },
+
+    {
+        "feature": "gallbladder wall thickening",
+        "possible_diseases": [
+            "cholecystitis"
+        ]
+    },
+
+    {
+        "feature": "pericholecystic fluid",
+        "possible_diseases": [
+            "cholecystitis"
+        ]
+    },
+
+    {
+        "feature": "dilated renal pelvis",
+        "possible_diseases": [
+            "hydronephrosis"
+        ]
+    },
+
+    {
+        "feature": "cystic lesion with septations",
+        "possible_diseases": [
+            "liver abscess"
+        ]
+    },
+
+    {
+        "feature": "hyperechoic focus with shadow",
+        "possible_diseases": [
+            "renal stone",
+            "gallstones"
+        ]
+    },
+
+    {
+        "feature": "portal vein dilatation",
+        "possible_diseases": [
+            "portal hypertension"
+        ]
+    },
+
+    {
+        "feature": "free fluid abdomen",
+        "possible_diseases": [
+            "ascites"
+        ]
+    },
+
+    {
+        "feature": "bladder wall mass",
+        "possible_diseases": [
+            "bladder mass"
+        ]
+    },
+
+    {
+        "feature": "polypoid lesion gallbladder",
+        "possible_diseases": [
+            "gallbladder polyp"
+        ]
+    },
+
+    {
+        "feature": "enlarged spleen",
+        "possible_diseases": [
+            "splenomegaly"
+        ]
+    },
+
+    {
+        "feature": "enlarged liver",
+        "possible_diseases": [
+            "hepatomegaly",
+            "fatty liver"
+        ]
+    },
+
+    {
+        "feature": "bright liver",
+        "possible_diseases": [
+            "fatty liver"
+        ]
+    },
+
+    {
+        "feature": "diffuse increased echogenicity",
+        "possible_diseases": [
+            "fatty liver"
+        ]
+    },
+
+    {
+        "feature": "hypoechoic pancreas",
+        "possible_diseases": [
+            "pancreatitis"
+        ]
+    },
+
+    {
+        "feature": "pancreatic duct dilation",
+        "possible_diseases": [
+            "pancreatitis",
+            "pancreatic mass"
+        ]
+    }
+]

@@ -1,0 +1,77 @@
+{
+    "male": {
+        "exam_type": "Abdominal Ultrasound",
+        "organs": {
+
+            "liver": "Liver measures up to 15 cm in craniocaudal dimension. Normal size, contour and echotexture. No focal hepatic lesion. Intrahepatic biliary radicals not dilated.",
+
+            "gallbladder": "Gallbladder well distended with thin wall (<3 mm). No calculus, sludge or pericholecystic fluid.",
+
+            "common_bile_duct": "Common bile duct measures within normal limits (<6 mm). No dilatation.",
+
+            "pancreas": "Pancreas normal in size and echotexture. No focal mass lesion or ductal dilatation.",
+
+            "spleen": "Spleen measures up to 13 cm. Normal size and echotexture.",
+
+            "right_kidney": "Right kidney measures approximately 9–12 cm. Normal cortical thickness and corticomedullary differentiation. No calculus or hydronephrosis.",
+
+            "left_kidney": "Left kidney measures approximately 9–12 cm. Normal cortical thickness and corticomedullary differentiation. No calculus or hydronephrosis.",
+
+            "urinary_bladder": "Urinary bladder well distended with smooth wall. No intraluminal mass or calculus.",
+
+            "prostate": "Prostate normal in size (approximately 20–30 cc) with homogeneous echotexture.",
+
+            "portal_vein": "Portal vein measures within normal limits (<13 mm). Normal hepatopetal flow.",
+
+            "ivc": "Inferior vena cava appears normal in caliber and compressibility.",
+
+            "retroperitoneum": "No retroperitoneal lymphadenopathy detected.",
+
+            "bowel_loops": "Bowel loops appear normal with no abnormal thickening.",
+
+            "lymph_nodes": "No significant abdominal lymphadenopathy.",
+
+            "ascites": "No free fluid detected in the peritoneal cavity."
+
+        }
+    },
+
+    "female": {
+        "exam_type": "Abdominal Ultrasound",
+        "organs": {
+
+            "liver": "Liver measures up to 15 cm in craniocaudal dimension. Normal size and echotexture. No focal lesion.",
+
+            "gallbladder": "Gallbladder well distended with thin wall (<3 mm). No calculus or sludge.",
+
+            "common_bile_duct": "Common bile duct measures within normal limits (<6 mm).",
+
+            "pancreas": "Pancreas normal in size and echotexture.",
+
+            "spleen": "Spleen measures up to 13 cm. Normal size and echotexture.",
+
+            "right_kidney": "Right kidney measures approximately 9–12 cm with preserved corticomedullary differentiation.",
+
+            "left_kidney": "Left kidney measures approximately 9–12 cm with preserved corticomedullary differentiation.",
+
+            "urinary_bladder": "Urinary bladder appears normal with smooth wall.",
+
+            "uterus": "Uterus normal in size and echotexture. Endometrial thickness within normal limits.",
+
+            "ovaries": "Both ovaries normal in size with normal follicular pattern.",
+
+            "portal_vein": "Portal vein diameter within normal limits (<13 mm).",
+
+            "ivc": "Inferior vena cava normal.",
+
+            "retroperitoneum": "No retroperitoneal lymphadenopathy.",
+
+            "bowel_loops": "Bowel loops appear normal.",
+
+            "lymph_nodes": "No significant abdominal lymphadenopathy.",
+
+            "ascites": "No free fluid detected."
+
+        }
+    }
+}

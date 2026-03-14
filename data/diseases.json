@@ -1,0 +1,186 @@
+[{
+        "disease": "fatty liver",
+        "organ": "liver",
+        "keywords": ["fatty liver", "hepatic steatosis"],
+        "measurement_rule": {
+            "type": "echogenicity",
+            "value": "increased"
+        },
+        "normal_measurement": {
+            "liver_size_cm_max": 15
+        },
+        "description": "Diffuse increased hepatic echogenicity with attenuation of posterior beam and poor visualization of intrahepatic vessels.",
+        "impression": "Fatty liver (hepatic steatosis).",
+        "severity_weight": 2,
+        "recommendation": "Lifestyle modification and liver function test."
+    },
+
+    {
+        "disease": "hepatomegaly",
+        "organ": "liver",
+        "keywords": ["hepatomegaly", "enlarged liver"],
+        "measurement_rule": {
+            "type": "size",
+            "threshold_cm": 15
+        },
+        "normal_measurement": {
+            "liver_size_cm_max": 15
+        },
+        "description": "Liver enlarged beyond normal craniocaudal dimension.",
+        "impression": "Hepatomegaly.",
+        "severity_weight": 3,
+        "recommendation": "Clinical correlation and liver function test."
+    },
+
+    {
+        "disease": "liver cyst",
+        "organ": "liver",
+        "keywords": ["liver cyst", "hepatic cyst"],
+        "description": "Well defined anechoic cystic lesion with posterior acoustic enhancement.",
+        "impression": "Simple hepatic cyst.",
+        "severity_weight": 1,
+        "recommendation": "No treatment required if asymptomatic."
+    },
+
+    {
+        "disease": "hepatic hemangioma",
+        "organ": "liver",
+        "keywords": ["hemangioma"],
+        "description": "Well circumscribed hyperechoic lesion in liver parenchyma.",
+        "impression": "Likely hepatic hemangioma.",
+        "severity_weight": 2,
+        "recommendation": "MRI if lesion larger than 3 cm."
+    },
+
+    {
+        "disease": "gallstones",
+        "organ": "gallbladder",
+        "keywords": ["gallstones", "stones", "cholelithiasis"],
+        "description": "Echogenic calculi with posterior acoustic shadow in gallbladder lumen.",
+        "impression": "Cholelithiasis.",
+        "severity_weight": 4,
+        "recommendation": "Surgical consultation if symptomatic."
+    },
+
+    {
+        "disease": "acute cholecystitis",
+        "organ": "gallbladder",
+        "keywords": ["cholecystitis"],
+        "measurement_rule": {
+            "type": "wall_thickness",
+            "threshold_mm": 3
+        },
+        "description": "Gallbladder wall thickening with pericholecystic fluid.",
+        "impression": "Features suggest acute cholecystitis.",
+        "severity_weight": 6,
+        "recommendation": "Urgent clinical evaluation."
+    },
+
+    {
+        "disease": "renal stone",
+        "organ": "kidney",
+        "keywords": ["renal stone", "kidney stone", "calculus"],
+        "description": "Echogenic focus with posterior acoustic shadow within renal pelvis.",
+        "impression": "Nephrolithiasis.",
+        "severity_weight": 3,
+        "recommendation": "Urology consultation."
+    },
+
+    {
+        "disease": "hydronephrosis",
+        "organ": "kidney",
+        "keywords": ["hydronephrosis"],
+        "description": "Dilated renal pelvis and calyces.",
+        "impression": "Hydronephrosis.",
+        "severity_weight": 4,
+        "recommendation": "Evaluate for obstruction."
+    },
+
+    {
+        "disease": "renal cyst",
+        "organ": "kidney",
+        "keywords": ["renal cyst"],
+        "description": "Anechoic cystic lesion with posterior acoustic enhancement.",
+        "impression": "Simple renal cyst.",
+        "severity_weight": 1,
+        "recommendation": "No treatment needed if asymptomatic."
+    },
+
+    {
+        "disease": "splenomegaly",
+        "organ": "spleen",
+        "keywords": ["splenomegaly", "enlarged spleen"],
+        "measurement_rule": {
+            "type": "size",
+            "threshold_cm": 13
+        },
+        "description": "Spleen enlarged beyond normal longitudinal dimension.",
+        "impression": "Splenomegaly.",
+        "severity_weight": 3,
+        "recommendation": "Clinical correlation recommended."
+    },
+
+    {
+        "disease": "pancreatitis",
+        "organ": "pancreas",
+        "keywords": ["pancreatitis"],
+        "description": "Pancreas appears enlarged and hypoechoic with surrounding inflammatory changes.",
+        "impression": "Features suggest pancreatitis.",
+        "severity_weight": 5,
+        "recommendation": "Serum amylase and lipase evaluation."
+    },
+
+    {
+        "disease": "pancreatic mass",
+        "organ": "pancreas",
+        "keywords": ["pancreatic mass", "pancreatic tumor"],
+        "description": "Hypoechoic mass lesion seen in pancreas.",
+        "impression": "Suspicious pancreatic mass.",
+        "severity_weight": 7,
+        "recommendation": "CT or MRI pancreas recommended."
+    },
+
+    {
+        "disease": "ascites",
+        "organ": "abdomen",
+        "keywords": ["ascites", "free fluid"],
+        "description": "Free fluid seen in peritoneal cavity.",
+        "impression": "Ascites.",
+        "severity_weight": 4,
+        "recommendation": "Evaluate for liver disease or infection."
+    },
+
+    {
+        "disease": "urinary bladder mass",
+        "organ": "urinary_bladder",
+        "keywords": ["bladder mass"],
+        "description": "Irregular echogenic lesion arising from bladder wall.",
+        "impression": "Suspicious urinary bladder mass.",
+        "severity_weight": 6,
+        "recommendation": "Cystoscopy recommended."
+    },
+
+    {
+        "disease": "bladder stone",
+        "organ": "urinary_bladder",
+        "keywords": ["bladder stone"],
+        "description": "Echogenic focus with posterior shadow in bladder lumen.",
+        "impression": "Vesical calculus.",
+        "severity_weight": 3,
+        "recommendation": "Urology consultation."
+    },
+
+    {
+        "disease": "portal hypertension",
+        "organ": "portal_vein",
+        "keywords": ["portal hypertension"],
+        "measurement_rule": {
+            "type": "portal_vein_diameter",
+            "threshold_mm": 13
+        },
+        "description": "Portal vein dilatation with possible collateral formation.",
+        "impression": "Features suggest portal hypertension.",
+        "severity_weight": 6,
+        "recommendation": "Hepatology consultation."
+    }
+]
